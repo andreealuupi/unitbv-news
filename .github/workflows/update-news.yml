@@ -65,7 +65,6 @@ jobs:
           (SITE / 'assets').mkdir(parents=True, exist_ok=True)
           for banner in (
               Path('assets/tsg-recruitment.jpg'),
-              Path('assets/unifest-poster.jpg'),
           ):
               if banner.exists():
                   (SITE / 'assets' / banner.name).write_bytes(banner.read_bytes())

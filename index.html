@@ -289,23 +289,13 @@ let version = "";
 let requestId = 0;
 
 const promoItem = {
-    title: "TSG recrutează!",
-    summary: "Alătură-te echipei care dezvoltă proiectele de digitalizare ale Universității.",
+    title: "Ce este TSG?",
+    summary: "Descopera echipa care dezvoltă proiectele de digitalizare ale Universității.",
     date: "Transilvania Star Group • tsg.unitbv.ro",
     image: "assets/tsg-recruitment.jpg"
 };
 
-const unifestPromoItem = {
-    title: "UniFEST - Distractie gratis, nu degeaba!",
-    summary: "Cel mai mare festival studentesc din Romania, un eveniment care aduce anual impreuna studenti din toate colturile tarii.",
-    date: "In perioada 6-16 noiembrie.",
-    image: "assets/unifest-poster.jpg"
-};
-
-const promoItems = new Set([
-    promoItem,
-    unifestPromoItem
-]);
+const promoItems = new Set([promoItem]);
 
 
 /* =========================
@@ -578,10 +568,6 @@ function buildSlides(newsItems) {
 
         if (newsNumber % 2 === 0) {
             slides.push(promoItem);
-        }
-
-        if (newsNumber % 3 === 0) {
-            slides.push(unifestPromoItem);
         }
     }
 
