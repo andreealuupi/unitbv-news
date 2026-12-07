@@ -333,7 +333,7 @@ jobs:
         with:
           path: site
 
-deploy:
+  deploy:
     needs: build
     runs-on: ubuntu-latest
 
